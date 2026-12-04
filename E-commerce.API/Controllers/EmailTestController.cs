@@ -23,6 +23,9 @@ namespace E_commerce.API.Controllers
             if (!_environment.IsDevelopment())
                 return NotFound();
 
+            if (string.IsNullOrWhiteSpace(to))
+                return BadRequest("A recipient email address is required.");
+
             await _emailService.SendEmailAsync(
                 to,
                 "SMTP Test",
