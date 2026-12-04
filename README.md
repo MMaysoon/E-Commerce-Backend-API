@@ -681,10 +681,6 @@ Stripe__WebhookSecret
 
 ---
 
-## Continuous Integration
-
-GitHub Actions runs the solution restore, Release build, and test steps on feature-branch pushes and pull requests targeting `master`.
-
 ## Resources
 
 - [ASP.NET Core Documentation](https://learn.microsoft.com/aspnet/core/)
